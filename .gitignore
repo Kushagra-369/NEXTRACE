@@ -234,3 +234,18 @@ __pycache__/
 # Generated scan history
 /history/*
 !/history/.gitkeep.venv/
+
+# Local environments and generated files
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+reports/
+dashboard/node_modules/
+dashboard/dist/
+
+# Local backup copies
+*.bak
+*.backup-*
