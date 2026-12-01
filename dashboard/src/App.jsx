@@ -62,7 +62,7 @@ function App() {
   const [tlsLoading, setTlsLoading] = useState(false)
   async function checkHealth() {
     try {
-      const response = await fetch(`${API}/api/health`)
+      const response = await fetch(`${API}/health`)
       if (!response.ok) throw new Error()
       setHealth('online')
     } catch {
