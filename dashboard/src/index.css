@@ -124,3 +124,44 @@ footer span { color: #40d981; padding: 0 5px; }
 }
 .history-row strong { color: #4be58d; margin-bottom: 5px; }
 .history-row small { color: #718077; }
+
+
+/* Day 30: unified report history */
+.history-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  min-width: 135px;
+  text-align: right;
+}
+.history-meta small {
+  color: #718077;
+  font-size: 10px;
+}
+.report-type {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #285338;
+  background: #10251a;
+  color: #64e99b;
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 9px;
+  letter-spacing: .4px;
+}
+.report-intelligence {
+  border-color: #5a4a21;
+  background: #282111;
+  color: #edc66b;
+}
+@media(max-width: 620px) {
+  .history-row {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .history-meta {
+    align-items: flex-start;
+    text-align: left;
+  }
+}

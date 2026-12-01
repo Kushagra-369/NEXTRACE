@@ -186,3 +186,36 @@ Unauthorized scanning may violate laws, policies, or terms of service.
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
+
+## Extended Security Platform
+
+NEXTRACE includes six analysis sources: Web Security, TLS, Linux Security,
+Host Network Exposure, Process and Service Auditing, and Security Intelligence.
+
+The FastAPI backend exposes:
+- GET /health
+- GET /api/reports
+- POST /api/web/analyze
+- POST /api/tls/analyze
+- POST /api/linux/audit
+- POST /api/host/audit
+- POST /api/process/audit
+- POST /api/intelligence/analyze
+
+The React dashboard communicates with the local FastAPI backend.
+Start the backend with:
+PYTHONPATH=src uvicorn nextrace.api:app --host 127.0.0.1 --port 8001
+
+Start the dashboard from its directory with:
+npm install
+npm run dev
+
+The Intelligence Engine normalizes and deduplicates observations from available
+reports. Its risk score is a prioritization aid, not proof of compromise.
+Unavailable report sources must not be interpreted as clean.
+
+Run tests with: PYTHONPATH=src pytest -q
+Build dashboard with: cd dashboard && npm run build
+
+Use NEXTRACE only on systems you own or are explicitly authorized to assess.
